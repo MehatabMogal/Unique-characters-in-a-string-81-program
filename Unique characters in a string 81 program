@@ -1,0 +1,5 @@
+text = "programming"
+
+unique_chars = set(text)
+
+print("Unique characters:", unique_chars)
